@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventura em Português - Quiz!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Short+Stack&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="game-container">
+        <section id="start-screen" class="game-section active">
+            <h1>Aventura em Português</h1>
+            <img src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMjAwIDE4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iNCI+CiAgICA8cGF0aCBkPSJNMTAgNzAgTDEwMCAyMCBMMTkwIDcwIiBmaWxsPSIjZjc3OTc5IiAvPgogICAgPHBhdGggZD0iTTMwIDE3MCBWIDcwIEgxNzAgViAxNzAgWiIgZmlsbD0iI2ZmZDQ3ZSIgLz4KICAgIDxwYXRoIGQ9Ik03NSAxNzAgViAxMTAgSDEyNSBWIDE3MCIgZmlsbD0iIzhjY2FlZSIgLz4KICAgIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjUwIiByPSIxMCIgZmlsbD0iI2Y5ZjljOSIgLz4KICA8L2c+Cjwvc3ZnPg==" alt="Desenho de uma escola" width="150" height="150">
+            <h2>Quiz dos Verbos!</h2>
+            <p class="intro-text">Teste seus conhecimentos. Acerte 10 perguntas para vencer!</p>
+            <button id="start-button" class="btn">Começar Jogo!</button>
+        </section>
+
+        <section id="quiz-screen" class="game-section">
+            <header id="quiz-header">
+                <div id="question-counter">Pergunta: 1/10</div>
+                <div id="score-counter">Acertos: 0</div>
+            </header>
+            <div id="question-container">
+                <p id="sentence-text">Eu ___ feliz.</p>
+            </div>
+            <div id="options-container">
+                </div>
+            <div id="feedback-container">
+                <p id="correct-sentence-display"></p>
+                <p id="tense-display"></p>
+            </div>
+        </section>
+
+        <section id="end-screen" class="game-section">
+            <h2>Fim de Jogo!</h2>
+            <p id="final-score">Você acertou X de 10 perguntas.</p>
+            <p id="final-message">Parabéns!</p>
+            <button id="reset-button" class="btn">Jogar Novamente</button>
+        </section>
+    </div>
+    
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="questions.js"></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
